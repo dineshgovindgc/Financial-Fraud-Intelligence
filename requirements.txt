@@ -1,0 +1,16 @@
+
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+scikit-learn
+sqlalchemy
+psycopg[binary]
+python-dotenv
+streamlit
+jupyter
+ipykernel
+joblib
+pytest
+pyarrow

@@ -1,0 +1,68 @@
+
+# ==========================================
+# Python environment and cache
+# ==========================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Raw and processed datasets
+# Keep directory placeholders only
+# ==========================================
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+data/features/*
+!data/features/.gitkeep
+
+# ==========================================
+# Generated model artifacts
+# Keep directory placeholders only
+# ==========================================
+models/*
+!models/.gitkeep
+
+*.joblib
+*.pkl
+*.pickle
+
+# ==========================================
+# Generated analysis and evaluation outputs
+# Keep source documentation and selected figures
+# ==========================================
+reports/**/*.csv
+reports/**/*.json
+
+# Uncomment the following if you do not want
+# generated figures stored in GitHub:
+# reports/figures/*
+
+# ==========================================
+# Editor and operating-system files
+# ==========================================
+.vscode/
+.idea/
